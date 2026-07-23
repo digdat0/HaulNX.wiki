@@ -74,7 +74,8 @@ Availability varies a little between RetroArch releases; this is the well-trodde
 | `supervision` | Potator | |
 | `3do` | Opera | Needs BIOS |
 | `cd-i` | — | No practical Switch option |
-| `gc`, `wii`, `ps2`, `3ds` | — | Beyond the Switch — folders are for library organization only |
+| `3ds` | — | No core — use the standalone [Dekopon](Emulator-Dekopon) |
+| `gc`, `wii`, `ps2` | — | Beyond the Switch — folders are for library organization only |
 
 ## Tips
 

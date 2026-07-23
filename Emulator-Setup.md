@@ -11,12 +11,13 @@ Each emulator gets its own page with install steps, where it expects ROMs, and h
 | Emulator | Systems | Runs as | ROM path notes |
 |---|---|---|---|
 | [RetroArch](Emulator-RetroArch) | Nearly everything (cores) | Homebrew NRO | Scans any folder — point playlists at `sd:/roms` |
-| [TICO](Emulator-TICO) | Multi-system frontend | Homebrew NRO | Set its ROM path to `sd:/roms`, or point HaulNX at `sd:/tico/roms` |
+| [TICO](Emulator-TICO) | Multi-system frontend | Homebrew NRO | Set its ROM path to `sd:/roms` in TICO's settings |
 | [SCCM-Retro](Emulator-SCCM-Retro) | Multi-system (Linux build) | Linux partition | ROMs live on the Linux partition — copy or sync from `sd:/roms` |
 | [Lakka](Emulator-Lakka) | Nearly everything (RetroArch/Linux) | Linux partition | Same partition caveat as SCCM-Retro |
 | [PPSSPP](Emulator-PPSSPP) | Sony PSP | Homebrew NRO | Built-in file browser — just navigate to `sd:/roms/psp` |
 | [mGBA](Emulator-mGBA) | GBA, GB, GBC | Homebrew NRO | File browser — `sd:/roms/gba`, `sd:/roms/gb`, `sd:/roms/gbc` |
 | [melonDS](Emulator-melonDS) | Nintendo DS | Homebrew NRO | File browser — `sd:/roms/nds`; needs BIOS/firmware files |
+| [Dekopon](Emulator-Dekopon) | Nintendo 3DS | Homebrew NRO | Paths › **Rom folder** → `sd:/roms/3ds` |
 | [pFBN (Final Burn Neo)](Emulator-pFBN) | Arcade, Neo Geo, CPS | Homebrew NRO | Wants unmodified romset zips — `sd:/roms/fbneo`, `sd:/roms/neo-geo` |
 | [pSNES / pNES](Emulator-pSNES-pNES) | SNES / NES standalones | Homebrew NRO | File browser — `sd:/roms/snes`, `sd:/roms/nes` |
 | [MAME (MAME-NX)](Emulator-MAME) | Arcade | Homebrew NRO | Romset version must match the MAME build — `sd:/roms/arcade` |
@@ -41,7 +42,7 @@ These are the folder names HaulNX creates under the ROM root. Emulator pages ref
 | `saturn` / `dc` | Saturn / Dreamcast | | `3do` / `cd-i` | CD-era oddballs |
 | `atomiswave` / `naomi` | Sega arcade | | `arcade` / `fbneo` | Arcade romsets |
 
-A note on expectations: the Switch (especially unclocked) comfortably emulates up through the 16/32-bit generations, PS1, and most handhelds. N64, Saturn, Dreamcast, PSP, and DS range from "great" to "depends on the game." GameCube/Wii/PS2/3DS folders exist for library organization — no Switch-side emulator runs those well.
+A note on expectations: the Switch (especially unclocked) comfortably emulates up through the 16/32-bit generations, PS1, and most handhelds. N64, Saturn, Dreamcast, PSP, and DS range from "great" to "depends on the game." 3DS is newly playable via [Dekopon](Emulator-Dekopon), game-dependent. GameCube/Wii/PS2 folders exist for library organization — no Switch-side emulator runs those well.
 
 ## Legal note
 
