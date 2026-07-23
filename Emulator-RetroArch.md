@@ -80,4 +80,3 @@ Availability varies a little between RetroArch releases; this is the well-trodde
 
 - **Rescan after every HaulNX session** — playlists don't watch the filesystem.
 - If a scan finds nothing, check you scanned `sd:/roms` and not a subfolder of the wrong drive letter mount — on Switch the SD root is just `/` in RetroArch's file browser, so the path reads `/roms`.
-- Changed HaulNX's **ROM Download Folder** (Settings › Manage data)? Scan that folder instead.

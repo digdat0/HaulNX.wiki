@@ -2,7 +2,7 @@ HaulNX downloads ROMs into per-console folders under **`sd:/roms/`** (for exampl
 
 > **Best effort:** these guides are community-maintained and may lag behind emulator updates. Each emulator's own website is the authoritative source for setup — consult it if anything here doesn't match what you see.
 
-> **Change the download folder:** Settings › Manage data › **ROM Download Folder** lets you move the library root somewhere else (e.g. if your emulator insists on its own path). Everywhere this wiki says `sd:/roms`, substitute your override.
+> **One library:** `sd:/roms` is the central ROM library, and every guide here configures the emulator to read from it. Keep it that way — point each emulator at `sd:/roms` rather than moving HaulNX's downloads to suit one emulator, and your whole collection stays shared between all of them.
 
 ## Emulators covered
 

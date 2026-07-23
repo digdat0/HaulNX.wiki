@@ -10,17 +10,14 @@ TICO is a polished multi-system emulator frontend for the Switch, and the emulat
 2. Copy `tico.nro` to `sd:/switch/` (or `sd:/switch/tico/`).
 3. First launch creates its data folder at `sd:/tico/` — config, BIOS folders, and its default ROM library at `sd:/tico/roms/`.
 
-## Line up the ROM folders
+## Point TICO at your HaulNX library
 
-TICO defaults to `sd:/tico/roms/<system>/`; HaulNX defaults to `sd:/roms/<system>/`. Pick **one** of these — don't do both:
+TICO defaults to `sd:/tico/roms/<system>/`, but `sd:/roms` is the central library every emulator on this wiki shares — so point TICO there:
 
-**Option A — point HaulNX at TICO's library (recommended).**
-In HaulNX: **Settings › Manage data › ROM Download Folder** → set it to `sd:/tico/roms`. HaulNX creates any missing system folders there and downloads straight into TICO's world. Because the system folder names match, everything lands under the right console — remember the [hub page](Emulator-Setup) note: everywhere this wiki says `sd:/roms`, read your override (`sd:/tico/roms`).
+1. In TICO's settings, change the library/ROM path to `sd:/roms` — check [ticoverse.com](https://ticoverse.com) for where the setting lives in the current version.
+2. Rescan (see below). Because TICO's system folder names are the same slugs HaulNX uses, everything shows up under the right console automatically.
 
-**Option B — point TICO at HaulNX's library.**
-TICO's ROM root is configurable too. If your TICO build exposes the library/ROM path in its settings menu, set it to `sd:/roms` and rescan — check [ticoverse.com](https://ticoverse.com) for where that setting lives in the current version.
-
-Option A is a two-tap change in HaulNX and always works; Option B keeps the library emulator-neutral at `sd:/roms` (RetroArch and friends share it without any override).
+If your TICO build doesn't expose the ROM path in its settings, copy games from `sd:/roms/<system>/` into `sd:/tico/roms/<system>/` with HaulNX's file browser (Settings › Manage data) instead — but leave the library itself at `sd:/roms`.
 
 ## Rescan after downloading
 
