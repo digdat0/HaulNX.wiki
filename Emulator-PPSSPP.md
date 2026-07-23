@@ -2,7 +2,7 @@
 
 > **Best effort:** this guide is community-maintained and may lag behind new releases. The emulator's own site (linked above) is the authoritative source — if anything here doesn't match what you see, trust their instructions.
 
-PPSSPP is the PSP emulator, and m4xw's standalone Switch port is one of the best-running emulators on the console — generally smoother than the PPSSPP core inside RetroArch, which is why the [hub page](Emulator-Setup) recommends the standalone.
+PPSSPP is the PSP emulator, and m4xw's standalone Switch port is one of the best-running emulators on the console — generally smoother than the PPSSPP core inside RetroArch, which is why the [wiki home](Home) recommends the standalone.
 
 ## Install
 

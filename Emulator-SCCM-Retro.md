@@ -19,7 +19,7 @@ Follow the official guide — it's the authority here and the tooling updates re
 HaulNX writes to `sd:/roms/<console>/` on the **FAT32** partition; SCCM-Retro reads from the **Linux** partition. The two filesystems can't see each other directly, so you sync:
 
 - Follow SCCM's own **Add ROMs and BIOS** guide (linked from the [install guide](https://guides.socalconsolemodding.com/how-to-install-sccm-retro/)) for the supported transfer methods — network transfer from a PC while SCCM-Retro is running, or copying onto the Linux partition from a PC that can mount it.
-- HaulNX's folder names (`snes`, `gba`, `psx`, ...) map onto the usual per-system folder scheme retro builds use, so transfers are mostly drag-the-folder-across. Where SCCM-Retro's system folder names differ, match its names — the [folder table on the hub page](Emulator-Setup) tells you what each HaulNX slug contains.
+- HaulNX's folder names (`snes`, `gba`, `psx`, ...) map onto the usual per-system folder scheme retro builds use, so transfers are mostly drag-the-folder-across. Where SCCM-Retro's system folder names differ, match its names — the [folder table on the wiki home](Home#haulnx-folder-names) tells you what each HaulNX slug contains.
 - Rescan/refresh the game list inside SCCM-Retro after adding files.
 
 > **Tip:** if you use both worlds regularly, consider treating the FAT32 `sd:/roms` library as your master copy — download and organize with HaulNX, then sync to the Linux partition in batches.
