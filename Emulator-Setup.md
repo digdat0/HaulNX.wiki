@@ -1,0 +1,46 @@
+HaulNX downloads ROMs into per-console folders under **`sd:/roms/`** (for example `sd:/roms/snes/`, `sd:/roms/gba/`). HaulNX is only the downloader — it doesn't play anything. This section of the wiki covers pointing each popular emulator at that library so your downloads Just Work.
+
+> **Change the download folder:** Settings › Manage data › **ROM Download Folder** lets you move the library root somewhere else (e.g. if your emulator insists on its own path). Everywhere this wiki says `sd:/roms`, substitute your override.
+
+## Emulators covered
+
+Each emulator gets its own page with install steps, where it expects ROMs, and how to line that up with HaulNX's folders.
+
+| Emulator | Systems | Runs as | ROM path notes |
+|---|---|---|---|
+| [RetroArch](Emulator-RetroArch) | Nearly everything (cores) | Homebrew NRO | Scans any folder — point playlists at `sd:/roms` |
+| [TICO](Emulator-TICO) | Multi-system frontend | Homebrew NRO | Set its ROM path to `sd:/roms`, or point HaulNX at `sd:/tico/roms` |
+| [SCCM-Retro](Emulator-SCCM-Retro) | Multi-system (Linux build) | Linux partition | ROMs live on the Linux partition — copy or sync from `sd:/roms` |
+| [Lakka](Emulator-Lakka) | Nearly everything (RetroArch/Linux) | Linux partition | Same partition caveat as SCCM-Retro |
+| [PPSSPP](Emulator-PPSSPP) | Sony PSP | Homebrew NRO | Built-in file browser — just navigate to `sd:/roms/psp` |
+| [mGBA](Emulator-mGBA) | GBA, GB, GBC | Homebrew NRO | File browser — `sd:/roms/gba`, `sd:/roms/gb`, `sd:/roms/gbc` |
+| [melonDS](Emulator-melonDS) | Nintendo DS | Homebrew NRO | File browser — `sd:/roms/nds`; needs BIOS/firmware files |
+| [pFBN (Final Burn Neo)](Emulator-pFBN) | Arcade, Neo Geo, CPS | Homebrew NRO | Wants unmodified romset zips — `sd:/roms/fbneo`, `sd:/roms/neo-geo` |
+| [pSNES / pNES](Emulator-pSNES-pNES) | SNES / NES standalones | Homebrew NRO | File browser — `sd:/roms/snes`, `sd:/roms/nes` |
+| [MAME (MAME-NX)](Emulator-MAME) | Arcade | Homebrew NRO | Romset version must match the MAME build — `sd:/roms/arcade` |
+
+**Not sure which to pick?** Start with **RetroArch** — one install covers almost every console HaulNX can download for, and its playlist scanner understands the `sd:/roms/<console>` layout with zero per-file work.
+
+## HaulNX folder names
+
+These are the folder names HaulNX creates under the ROM root. Emulator pages refer to them by slug.
+
+| Slug | System | | Slug | System |
+|---|---|---|---|---|
+| `nes` / `fds` | NES / Famicom Disk System | | `psx` / `ps2` / `psp` | PlayStation / PS2 / PSP |
+| `snes` | Super Nintendo | | `pc-engine` / `pc-engine-cd` / `supergrafx` / `pc-fx` | NEC systems |
+| `n64` | Nintendo 64 | | `neo-geo` / `neo-geo-cd` | Neo Geo AES/MVS / CD |
+| `gb` / `gbc` / `gba` | Game Boy line | | `neo-geo-pocket` / `neo-geo-pocket-color` | Neo Geo Pocket |
+| `nds` / `3ds` | DS / 3DS | | `atari-2600` / `atari-5200` / `atari-7800` | Atari consoles |
+| `gc` / `wii` | GameCube / Wii | | `atari-lynx` / `atari-jaguar` | Atari handheld / Jaguar |
+| `virtual-boy` / `pokemon-mini` / `game-and-watch` | Nintendo oddballs | | `wonderswan` / `wonderswan-color` | Bandai WonderSwan |
+| `sg-1000` / `master-system` / `game-gear` | Sega 8-bit | | `colecovision` / `intellivision` / `odyssey2` | Early consoles |
+| `genesis` / `sega-cd` / `sega-32x` | Sega 16-bit | | `vectrex` / `channel-f` / `supervision` | Early consoles |
+| `saturn` / `dc` | Saturn / Dreamcast | | `3do` / `cd-i` | CD-era oddballs |
+| `atomiswave` / `naomi` | Sega arcade | | `arcade` / `fbneo` | Arcade romsets |
+
+A note on expectations: the Switch (especially unclocked) comfortably emulates up through the 16/32-bit generations, PS1, and most handhelds. N64, Saturn, Dreamcast, PSP, and DS range from "great" to "depends on the game." GameCube/Wii/PS2/3DS folders exist for library organization — no Switch-side emulator runs those well.
+
+## Legal note
+
+HaulNX ships with no collections and no games. These pages assume you're using your own legally obtained backups.
