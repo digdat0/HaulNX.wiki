@@ -14,22 +14,13 @@ TICO is a polished multi-system emulator frontend for the Switch, and the emulat
 
 TICO defaults to `sd:/tico/roms/<system>/`; HaulNX defaults to `sd:/roms/<system>/`. Pick **one** of these — don't do both:
 
-**Option A — point TICO at HaulNX's library (recommended).**
-Edit `sd:/tico/config/general.jsonc` and set the ROM path:
+**Option A — point HaulNX at TICO's library (recommended).**
+In HaulNX: **Settings › Manage data › ROM Download Folder** → set it to `sd:/tico/roms`. HaulNX creates any missing system folders there and downloads straight into TICO's world. Because the system folder names match, everything lands under the right console — remember the [hub page](Emulator-Setup) note: everywhere this wiki says `sd:/roms`, read your override (`sd:/tico/roms`).
 
-```jsonc
-{
-  // ...existing settings...
-  "roms_path": "sdmc:/roms"
-}
-```
+**Option B — point TICO at HaulNX's library.**
+TICO's ROM root is configurable too. If your TICO build exposes the library/ROM path in its settings menu, set it to `sd:/roms` and rescan — check [ticoverse.com](https://ticoverse.com) for where that setting lives in the current version.
 
-Because the system folder names match, everything HaulNX has downloaded shows up under the right console after a rescan.
-
-**Option B — point HaulNX at TICO's library.**
-In HaulNX: **Settings › Manage data › ROM Download Folder** → set it to `sd:/tico/roms`. HaulNX creates any missing system folders there and downloads straight into TICO's world.
-
-Option A keeps your library emulator-neutral (RetroArch and friends can share it); Option B is the move if you already have a big collection under `sd:/tico/roms` and don't want to relocate it.
+Option A is a two-tap change in HaulNX and always works; Option B keeps the library emulator-neutral at `sd:/roms` (RetroArch and friends share it without any override).
 
 ## Rescan after downloading
 

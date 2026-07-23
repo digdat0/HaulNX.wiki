@@ -16,7 +16,7 @@ Arcade emulation has one rule that trips everyone: **romsets are version-locked.
 
 HaulNX's `fbneo`, `neo-geo`, and `arcade` folders hold exactly the kind of zipped sets pFBN wants. Two ways to connect them:
 
-- **Change pFBN's ROM path** — recent pEMU builds let you edit the per-system ROM folder in the options menu (or in the `pfbn.cfg` config file in its folder). Point the arcade/Neo Geo entries at `sd:/roms/fbneo` and `sd:/roms/neo-geo`.
+- **Change pFBN's ROM path** — recent pEMU builds let you edit the per-system ROM folder in the options menu. Point the arcade/Neo Geo entries at `sd:/roms/fbneo` and `sd:/roms/neo-geo`.
 - **Or just copy** the zips from `sd:/roms/<folder>` into `sd:/switch/pfbn/roms/<system>/` — HaulNX's file browser (Settings › Manage data) can do it on-console.
 
 Rescan the game list from pFBN's menu after files change.

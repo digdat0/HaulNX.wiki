@@ -16,7 +16,7 @@ Worth knowing: the RetroArch cores ([Snes9x / Mesen / FCEUmm](Emulator-RetroArch
 
 Same two options as the rest of the pEMU family:
 
-- **Change the ROM path** in the app's options menu (or its `.cfg` file in the app folder) to HaulNX's folders: `sd:/roms/snes` for pSNES, `sd:/roms/nes` for pNES.
+- **Change the ROM path** in the app's options menu to HaulNX's folders: `sd:/roms/snes` for pSNES, `sd:/roms/nes` for pNES.
 - **Or copy** games across with HaulNX's file browser (Settings › Manage data) into the default `roms/` folders.
 
 Refresh/rescan the game list from the menu after adding files.
