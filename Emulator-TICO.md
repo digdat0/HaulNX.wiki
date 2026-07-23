@@ -1,5 +1,7 @@
 **Systems:** multi-system frontend · **Runs as:** homebrew NRO · **Get it:** [ticoverse.com](https://ticoverse.com)
 
+> **Best effort:** this guide is community-maintained and may lag behind new releases. The emulator's own site (linked above) is the authoritative source — if anything here doesn't match what you see, trust their instructions.
+
 TICO is a polished multi-system emulator frontend for the Switch, and the emulator HaulNX's folder layout grew up alongside — TICO's system folder names (`nes`, `snes`, `n64`, `gba`, `psx`, `dc`, ...) are the same slugs HaulNX uses under `sd:/roms/`. That makes the two line up almost for free; you just have to make them agree on **one** ROM root.
 
 ## Install

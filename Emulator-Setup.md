@@ -1,5 +1,7 @@
 HaulNX downloads ROMs into per-console folders under **`sd:/roms/`** (for example `sd:/roms/snes/`, `sd:/roms/gba/`). HaulNX is only the downloader — it doesn't play anything. This section of the wiki covers pointing each popular emulator at that library so your downloads Just Work.
 
+> **Best effort:** these guides are community-maintained and may lag behind emulator updates. Each emulator's own website is the authoritative source for setup — consult it if anything here doesn't match what you see.
+
 > **Change the download folder:** Settings › Manage data › **ROM Download Folder** lets you move the library root somewhere else (e.g. if your emulator insists on its own path). Everywhere this wiki says `sd:/roms`, substitute your override.
 
 ## Emulators covered

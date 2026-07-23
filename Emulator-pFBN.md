@@ -1,5 +1,7 @@
 **Systems:** arcade — Neo Geo, CPS-1/2/3, and hundreds more (`fbneo`, `neo-geo`, `arcade`) · **Runs as:** homebrew NRO · **Get it:** [GameBrew page](https://www.gamebrew.org/wiki/PFBN_Switch) / Cpasjuste's pEMU releases
 
+> **Best effort:** this guide is community-maintained and may lag behind new releases. The emulator's own site (linked above) is the authoritative source — if anything here doesn't match what you see, trust their instructions.
+
 pFBN is Cpasjuste's Switch port of **Final Burn Neo**, the go-to arcade emulator for Neo Geo and Capcom (CPS) boards, with side support for several consoles. It's part of the same pEMU family as [pSNES / pNES](Emulator-pSNES-pNES), so the three look and configure alike.
 
 Arcade emulation has one rule that trips everyone: **romsets are version-locked.** Read the romset section before blaming the emulator.

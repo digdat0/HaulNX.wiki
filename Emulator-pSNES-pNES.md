@@ -1,5 +1,7 @@
 **Systems:** Super Nintendo (`snes`) / NES (`nes`) · **Runs as:** homebrew NROs · **Get it:** Cpasjuste's pEMU releases — see the [pSNES GameBrew page](https://www.gamebrew.org/wiki/PSNES_Switch)
 
+> **Best effort:** this guide is community-maintained and may lag behind new releases. The emulator's own site (linked above) is the authoritative source — if anything here doesn't match what you see, trust their instructions.
+
 pSNES and pNES are standalone SNES and NES emulators from Cpasjuste's **pEMU** family — the same shell as [pFBN](Emulator-pFBN), wrapped around proven cores (pSNES is built on Snes9x). You get a clean full-screen game list with box art and dead-simple configuration, without pulling in all of RetroArch.
 
 Worth knowing: the RetroArch cores ([Snes9x / Mesen / FCEUmm](Emulator-RetroArch)) cover the same ground with more options; the pEMU apps win on simplicity and boot-straight-into-a-game-list feel. Run whichever fits how you play.

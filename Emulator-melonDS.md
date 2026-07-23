@@ -1,5 +1,7 @@
 **Systems:** Nintendo DS (`nds`) · **Runs as:** homebrew NRO · **Get it:** [hb-app.store listing](https://hb-app.store/switch/melonDS) · [GBAtemp continuation thread](https://gbatemp.net/threads/melonds-for-switch-continuation-part-2.671101/)
 
+> **Best effort:** this guide is community-maintained and may lag behind new releases. The emulator's own site (linked above) is the authoritative source — if anything here doesn't match what you see, trust their instructions.
+
 melonDS is the DS emulator of choice on Switch. The port started with Hydr8gon, got its big performance work (JIT recompiler) from RSDuck, and is carried on today by community builds — grab whichever the GBAtemp thread or the Homebrew App Store currently points at.
 
 This is the one emulator on this wiki with a **hard BIOS requirement** — it won't start games without DS system files.

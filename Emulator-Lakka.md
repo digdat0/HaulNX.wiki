@@ -1,5 +1,7 @@
 **Systems:** nearly everything (RetroArch on Linux) · **Runs as:** Linux, booted via hekate · **Get it:** [lakka.tv](https://www.lakka.tv/get/) · [Switch docs](https://www.lakka.tv/doc/Nintendo-Switch/)
 
+> **Best effort:** this guide is community-maintained and may lag behind new releases. The emulator's own site (linked above) is the authoritative source — if anything here doesn't match what you see, trust their instructions.
+
 Lakka is a minimal Linux distribution that boots straight into RetroArch. On the Switch it runs on the Linux4Tegra (L4T) stack, which means better performance than the Horizon-side RetroArch NRO for some heavy cores (Dreamcast, N64, PSP) — the trade-off is that you reboot into it rather than launching it from the homebrew menu.
 
 Like [SCCM-Retro](Emulator-SCCM-Retro), its ROM library is **not** the FAT32 `sd:/roms` folder HaulNX writes to — there's a copy step (below). Unlike SCCM-Retro, Lakka does **not** need its own partition; it lives in folders on your existing FAT32 card.

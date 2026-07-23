@@ -1,5 +1,7 @@
 **Systems:** multi-system (preconfigured Linux build) · **Runs as:** Linux partition, booted from a homebrew launcher · **Get it:** [SCCM guides](https://guides.socalconsolemodding.com/how-to-install-sccm-retro/)
 
+> **Best effort:** this guide is community-maintained and may lag behind new releases. The emulator's own site (linked above) is the authoritative source — if anything here doesn't match what you see, trust their instructions.
+
 SCCM-Retro is SoCal Console Modding's preconfigured retro-gaming build. Unlike the NRO emulators on this wiki, it doesn't run inside Horizon at all — it lives on its **own Linux partition** on your SD card and takes over the console when booted. Cover art, save states, and cheats come preconfigured; games do not.
 
 The catch for HaulNX users: **its ROMs live on the Linux partition, not the FAT32 side** where HaulNX downloads to. There's one extra copy step, covered below.

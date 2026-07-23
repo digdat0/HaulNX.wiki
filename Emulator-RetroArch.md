@@ -1,5 +1,7 @@
 **Systems:** nearly everything HaulNX downloads for · **Runs as:** homebrew NRO · **Get it:** [retroarch.com](https://www.retroarch.com/?page=platforms) → Nintendo Switch, or the [libretro install guide](https://docs.libretro.com/guides/install-libnx/)
 
+> **Best effort:** this guide is community-maintained and may lag behind new releases. The emulator's own site (linked above) is the authoritative source — if anything here doesn't match what you see, trust their instructions.
+
 RetroArch is the one-install-covers-everything option: a frontend with per-system "cores" for almost every console in HaulNX's folder list. If you only set up one emulator, make it this one.
 
 ## Install

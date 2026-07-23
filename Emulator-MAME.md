@@ -1,5 +1,7 @@
 **Systems:** arcade (`arcade`) · **Runs as:** homebrew NRO · **Get it:** [lantus/mame-nx releases](https://github.com/lantus/mame-nx/releases)
 
+> **Best effort:** this guide is community-maintained and may lag behind new releases. The emulator's own site (linked above) is the authoritative source — if anything here doesn't match what you see, trust their instructions.
+
 MAME-NX is lantus's Switch port of **MAME 0.72** — the classic-era MAME, not the current one. That version number is the single most important fact on this page: it decides which romsets work, and it's why this emulator behaves differently from everything else on this wiki.
 
 Honest framing up front: MAME-NX saw its last release (v2.3) in April 2020 and targets a 2003-era MAME core. For most arcade games, [pFBN](Emulator-pFBN) or the FBNeo / MAME 2003-Plus cores in [RetroArch](Emulator-RetroArch) are better maintained and easier to feed. MAME-NX earns its slot for games those don't cover and for people who specifically have MAME 0.72 sets.

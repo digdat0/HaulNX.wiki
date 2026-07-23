@@ -1,5 +1,7 @@
 **Systems:** Game Boy Advance (`gba`), Game Boy (`gb`), Game Boy Color (`gbc`) · **Runs as:** homebrew NRO · **Get it:** [mgba.io/downloads](https://mgba.io/downloads.html)
 
+> **Best effort:** this guide is community-maintained and may lag behind new releases. The emulator's own site (linked above) is the authoritative source — if anything here doesn't match what you see, trust their instructions.
+
 mGBA is the reference Game Boy Advance emulator, and the Switch build is an **official** port maintained by the mGBA project itself. It's widely preferred over the RetroArch mGBA core on Switch — lighter, and with rock-solid audio/video sync.
 
 ## Install
