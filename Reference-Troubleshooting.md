@@ -45,6 +45,33 @@ If it's [NetherSX2](Emulator-NetherSX2), [DraStic](Emulator-DraStic), or [Cemu](
 
 - Load an **`.m3u`** playlist that lists all discs, not an individual disc — then use the emulator's in-menu disc-swap. Full walkthrough on [Disc Images & Multi-Disc Games](Reference-Disc-Images).
 
+## "An archive downloaded but didn't unpack"
+
+Most archives extract automatically. The known limitation: some **RAR3-compressed
+`.rar` files that use RAR's programmable filters can't be decompressed** by the
+bundled library. For those, the raw `.rar` is left in the console folder and you
+extract it on a PC. If a specific archive won't unpack, check the debug log
+(**Settings → View logs → View debug log**) for the exact reason.
+
+## "It re-downloaded over a file I already had"
+
+That's intended — it's how you refresh a file. When a download lands in
+`sdmc:/roms/<console>/` and a file of the **same name already exists, it's
+overwritten in place**, with no prompt and no separate backup (a single file via a
+move, or, for an archive, each extracted file as it's written). The `*` "installed"
+marker in a file list is informational only — it does **not** block re-downloading.
+
+It's never hidden, though:
+
+- **Logged.** Every completed download is recorded in the history
+  (`downloads.log`, viewable in Settings → View logs), noting when it
+  `(overwrote existing)` or `(overwrote N files)` for an archive.
+- **Shown in the queue.** A finished item's result column is colour-coded:
+  **`(repl)` orange** = an existing file was replaced (with a count, e.g.
+  `(repl 12)`, for multi-file archives); **`(new)` green** = a brand-new file.
+
+If you want to keep the old copy, move or rename it before downloading the new one.
+
 ## Still stuck
 
 - Each emulator's own site (linked at the top of its page) is authoritative for its quirks.

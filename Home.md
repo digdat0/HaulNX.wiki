@@ -49,6 +49,13 @@ Cross-cutting guides the emulator pages link to — worth reading once if you're
 - **[Disc Images & Multi-Disc Games](Reference-Disc-Images)** — `.cue`/`.bin`/`.chd`/`.gdi` explained, and how to handle multi-disc games with `.m3u` playlists.
 - **[Troubleshooting](Reference-Troubleshooting)** — "I downloaded a game but the emulator doesn't see it," black screens, slow games, missing saves.
 
+## HaulNX itself
+
+- **[App Utility](Reference-App-Utility)** — building collections on a PC, sending them to the console over Wi-Fi, and updating the app.
+- **[Configuration](Reference-Configuration)** — `dl_sources.json`, credentials, and every file HaulNX keeps on the card.
+- **[Building from Source](Building-from-Source)** — the devkitPro toolchain, the build, and a map of the source tree.
+- **[Contributing](Contributing)** — translations and code.
+
 ## HaulNX folder names
 
 These are the folder names HaulNX creates under the ROM root. Emulator pages refer to them by slug.
