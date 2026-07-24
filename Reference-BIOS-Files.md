@@ -9,6 +9,7 @@ Cartridge-era systems (NES, SNES, Genesis, Game Boy line, N64, GBA...) generally
 | HaulNX folder | Needed? | Typical file(s) |
 |---|---|---|
 | `psx` | **Required** | `scph5501.bin` / `scph1001.bin` / `scph5500.bin` (by region) |
+| `ps2` | **Required** | a PS2 BIOS dump for your region (e.g. `scph39001.bin`) |
 | `saturn` | Recommended | `saturn_bios.bin` (`sega_101.bin` / `mpr-17933.bin`) |
 | `dc` | Recommended | `dc_boot.bin`, `dc_flash.bin` |
 | `naomi` | **Required** | `naomi.zip` (keep zipped) |
@@ -17,7 +18,8 @@ Cartridge-era systems (NES, SNES, Genesis, Game Boy line, N64, GBA...) generally
 | `pc-engine-cd` | **Required** | `syscard3.pce` |
 | `pc-fx` | **Required** | `pcfx.rom` |
 | `neo-geo`, `neo-geo-cd` | **Required** | `neogeo.zip` (keep zipped) |
-| `nds` | **Required** | `bios7.bin`, `bios9.bin`, `firmware.bin` |
+| `nds` | **Required** | `bios7.bin`, `bios9.bin`, `firmware.bin` — [DraStic](Emulator-DraStic) wants the same dumps under different names |
+| `wiiu` | **Required** | `keys.txt` (Wii U title keys, not a BIOS) |
 | `fds` | **Required** | `disksys.rom` |
 | `3do` | **Required** | `panafz1.bin` (or similar 3DO BIOS) |
 | `x68000`-style / others | Varies | Check the core's docs |
@@ -33,7 +35,10 @@ The same file goes to a different place depending on which app runs the system:
 | [RetroArch](Emulator-RetroArch) (all cores) | `sd:/retroarch/cores/system/` — files directly in it, no subfolders unless a core's docs say otherwise |
 | [Flycast](Emulator-Flycast) (dc/naomi/atomiswave) | `sd:/flycast/data/` |
 | [melonDS](Emulator-melonDS) (nds) | next to the app, in `sd:/switch/melonds/` |
+| [DraStic](Emulator-DraStic) (nds) | `sd:/switch/drastic/system/`, renamed `nds_bios_arm7.bin` / `nds_bios_arm9.bin` / `nds_firmware.bin` |
+| [Cemu](Emulator-Cemu) (wiiu) | `sd:/switch/Cemu/keys.txt` |
 | [DuckStation](Emulator-DuckStation) (psx) | its `bios/` folder (set under Settings › BIOS) |
+| [NetherSX2](Emulator-NetherSX2) (ps2) | `sd:/switch/nethersx2/bios/` |
 | [Yaba Sanshiro](Emulator-YabaSanshiro) (saturn) | its `bios/` folder |
 | [MAME](Emulator-MAME) / [pFBN](Emulator-pFBN) (arcade/neo-geo) | BIOS zips live **in the romset folder** with the games |
 

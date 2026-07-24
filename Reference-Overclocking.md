@@ -1,4 +1,4 @@
-The Switch runs its CPU and GPU at conservative clocks to save battery and stay cool. For the heavier emulators — N64, Dreamcast, Saturn, PSP, DS, and 3DS especially — raising those clocks is the single biggest thing you can do to turn a stuttering game into a smooth one. This page covers doing it safely.
+The Switch runs its CPU and GPU at conservative clocks to save battery and stay cool. For the heavier emulators — N64, Dreamcast, Saturn, PSP, DS, 3DS, and PS2 especially — raising those clocks is the single biggest thing you can do to turn a stuttering game into a smooth one. This page covers doing it safely.
 
 > **Best effort:** overclocking is done through separate homebrew, not HaulNX. The tools below are the authoritative source for their own setup — this is an overview, not a replacement for their docs.
 >
@@ -14,7 +14,7 @@ The Switch runs its CPU and GPU at conservative clocks to save battery and stay 
 
 ## What to raise, and for what
 
-- **CPU clock** is what most emulators are bottlenecked by. Raising it helps N64, Saturn, Dreamcast, PSP, DS, and 3DS the most.
+- **CPU clock** is what most emulators are bottlenecked by. Raising it helps N64, Saturn, Dreamcast, PSP, DS, 3DS, and PS2 the most.
 - **GPU clock** matters when you're upscaling or running docked at higher resolution (DuckStation upscaling, PPSSPP rendering resolution).
 - **Memory (EMC) clock** gives a smaller, broader boost and runs warm — raise it last.
 
@@ -37,4 +37,4 @@ Docked gives you both more thermal headroom and higher official GPU/memory ceili
 
 ## Which emulators care
 
-Big help: [N64 (RetroArch)](Emulator-RetroArch), [Flycast / Dreamcast](Emulator-Flycast), [Yaba Sanshiro / Saturn](Emulator-YabaSanshiro), [PPSSPP / PSP](Emulator-PPSSPP), [melonDS / DS](Emulator-melonDS), [Dekopon / 3DS](Emulator-Dekopon). Little or no benefit: the 8- and 16-bit systems and the handhelds up through GBA — those run full-speed at stock clocks already.
+Big help: [N64 (RetroArch)](Emulator-RetroArch), [Flycast / Dreamcast](Emulator-Flycast), [Yaba Sanshiro / Saturn](Emulator-YabaSanshiro), [PPSSPP / PSP](Emulator-PPSSPP), [melonDS / DS](Emulator-melonDS), [Raikopon / 3DS](Emulator-Raikopon), [NetherSX2 / PS2](Emulator-NetherSX2), [Cemu / Wii U](Emulator-Cemu) — PS2 and Wii U need it more than anything else here, and are the cases where docked isn't really optional. Little or no benefit: the 8- and 16-bit systems and the handhelds up through GBA — those run full-speed at stock clocks already.

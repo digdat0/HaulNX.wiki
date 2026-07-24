@@ -14,9 +14,15 @@ Common problems, roughly in the order people hit them. HaulNX is only the downlo
 
 This is the most common one, and it's almost always one of three things:
 
-1. **It's still zipped.** Disc-based systems (`psx`, `saturn`, `dc`, `sega-cd`, `pc-engine-cd`) and several standalone emulators ([melonDS](Emulator-melonDS), [Dekopon](Emulator-Dekopon)) want the extracted file, not a `.zip`. Cartridge systems in [RetroArch](Emulator-RetroArch) are the exception — they read straight from `.zip`. See the emulator's page.
+1. **It's still zipped.** Disc-based systems (`psx`, `saturn`, `dc`, `sega-cd`, `pc-engine-cd`) and several standalone emulators ([melonDS](Emulator-melonDS), [Raikopon](Emulator-Raikopon), [Dekopon](Emulator-Dekopon)) want the extracted file, not a `.zip`. Cartridge systems in [RetroArch](Emulator-RetroArch) are the exception — they read straight from `.zip`, as does [DraStic](Emulator-DraStic) for DS. See the emulator's page.
 2. **The emulator hasn't scanned the folder.** RetroArch builds playlists by scanning — **rescan `sd:/roms` after every HaulNX session** (playlists don't watch the filesystem). Standalone emulators need the `/roms/<console>` folder added to their content list.
 3. **Wrong folder.** Confirm the game actually landed in `sd:/roms/<console>/` for the system you expect — the [folder-name table](Home#haulnx-folder-names) lists every slug.
+
+## "The emulator itself crashes the moment I open it"
+
+If it's [NetherSX2](Emulator-NetherSX2), [DraStic](Emulator-DraStic), or [Cemu](Emulator-Cemu), this is almost certainly the launch mode rather than a bad download. All three need the **full memory of a game override** and won't run in applet/album mode — the way most homebrew is normally started.
+
+**Hold R while opening an installed game** from the Switch home menu, and launch the emulator from the homebrew menu that appears. Each of those apps can also install a forwarder that does this for you. Nothing else on this wiki needs it.
 
 ## "It boots to a black screen / won't start"
 
@@ -26,8 +32,9 @@ This is the most common one, and it's almost always one of three things:
 
 ## "It runs, but too slowly"
 
-- **Overclock.** N64, Saturn, Dreamcast, PSP, DS, and 3DS lean on it heavily — see [Overclocking](Reference-Overclocking). Dock the console for the demanding ones.
-- **Temper expectations by system.** The Switch is great through the 16/32-bit generations, PS1, Dreamcast, PSP, and handhelds. N64/Saturn/DS are game-dependent. GameCube/Wii/PS2 don't realistically run — see [Experimental](Emulator-Experimental).
+- **Overclock.** N64, Saturn, Dreamcast, PSP, DS, 3DS, PS2, and Wii U lean on it heavily — see [Overclocking](Reference-Overclocking). Dock the console for the demanding ones.
+- **First run of a Cemu game is always the worst** — shaders compile as you play and cache afterwards. Give it a second session before judging.
+- **Temper expectations by system.** The Switch is great through the 16/32-bit generations, PS1, Dreamcast, PSP, and handhelds. N64/Saturn/DS/3DS are game-dependent, PS2 via [NetherSX2](Emulator-NetherSX2) works for lighter titles only, and Wii U via [Cemu](Emulator-Cemu) is brand new and varies wildly by game. GameCube/Wii don't realistically run — see [Experimental](Emulator-Experimental).
 - Turn off enhancements (upscaling, texture filtering, widescreen) if you enabled them — they cost performance.
 
 ## "My save disappeared"

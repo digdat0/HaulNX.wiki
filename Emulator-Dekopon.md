@@ -4,6 +4,8 @@
 
 Dekopon is a Nintendo 3DS emulator for the Switch — a fork of **Azahar** (the Citra lineage) with Switch-specific work, including a Vulkan backend. It's the reason the `3ds` folder in your library is no longer just for organization: as of v1.2.2 (July 2026) it boots and runs games at mostly full speed, with a compatibility sheet tracked from the repo. It's a young, fast-moving project, so expect releases to change details — check the repo when in doubt.
 
+> **Also look at [Raikopon](Emulator-Raikopon)** — a fork of Dekopon that has been releasing much more often, with a tabbed UI and a shader cache that survives restarts. It uses the same `sd:/switch/dekopon/` data folder, so the two share settings and saves if you install both.
+
 ## Install
 
 1. Download the latest release `.nro` from the [releases page](https://github.com/PalindromicBreadLoaf/dekopon/releases) and copy it to `sd:/switch/`.

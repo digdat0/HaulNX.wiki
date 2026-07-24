@@ -25,6 +25,8 @@ Each emulator gets its own page with install steps, where it expects ROMs, and h
 | [PPSSPP](Emulator-PPSSPP) | Sony PSP | Homebrew NRO | Built-in file browser — just navigate to `sd:/roms/psp` |
 | [mGBA](Emulator-mGBA) | GBA, GB, GBC | Homebrew NRO | File browser — `sd:/roms/gba`, `sd:/roms/gb`, `sd:/roms/gbc` |
 | [melonDS](Emulator-melonDS) | Nintendo DS | Homebrew NRO | File browser — `sd:/roms/nds`; needs BIOS/firmware files |
+| [DraStic](Emulator-DraStic) | Nintendo DS | Homebrew NRO | `sd:/roms/nds`; needs BIOS; reads zips; won't run in applet mode |
+| [Raikopon](Emulator-Raikopon) | Nintendo 3DS | Homebrew NRO | Set the ROM folder to `sd:/roms/3ds`; most active 3DS option |
 | [Dekopon](Emulator-Dekopon) | Nintendo 3DS | Homebrew NRO | Paths › **Rom folder** → `sd:/roms/3ds` |
 | [pFBN (Final Burn Neo)](Emulator-pFBN) | Arcade, Neo Geo, CPS | Homebrew NRO | Wants unmodified romset zips — `sd:/roms/fbneo`, `sd:/roms/neo-geo` |
 | [pSNES / pNES](Emulator-pSNES-pNES) | SNES / NES standalones | Homebrew NRO | File browser — `sd:/roms/snes`, `sd:/roms/nes` |
@@ -32,7 +34,9 @@ Each emulator gets its own page with install steps, where it expects ROMs, and h
 | [Flycast](Emulator-Flycast) | Dreamcast, NAOMI, Atomiswave | Homebrew NRO | Disc images in `sd:/roms/dc`; NAOMI/Atomiswave need BIOS |
 | [DuckStation](Emulator-DuckStation) | Sony PlayStation | Homebrew NRO | `sd:/roms/psx`; needs BIOS — or use RetroArch's PCSX core |
 | [Yaba Sanshiro](Emulator-YabaSanshiro) | Sega Saturn | Homebrew NRO | `sd:/roms/saturn`; heavy — expect misses on Switch |
-| [Experimental: GC / Wii / PS2](Emulator-Experimental) | GameCube, Wii, PS2 | Homebrew NRO | Not realistically playable — read before trying |
+| [NetherSX2](Emulator-NetherSX2) | Sony PlayStation 2 | Homebrew NRO | `sd:/roms/ps2`; needs BIOS; won't run in applet mode |
+| [Cemu](Emulator-Cemu) | Nintendo Wii U | Homebrew NRO | `sd:/roms/wiiu`; needs keys; brand new, expect rough edges |
+| [Experimental: GC / Wii](Emulator-Experimental) | GameCube, Wii | Homebrew NRO | Not realistically playable — read before trying |
 
 **Not sure which to pick?** Start with **RetroArch** — one install covers almost every console HaulNX can download for, and its playlist scanner understands the `sd:/roms/<console>` layout with zero per-file work.
 
@@ -41,7 +45,7 @@ Each emulator gets its own page with install steps, where it expects ROMs, and h
 Cross-cutting guides the emulator pages link to — worth reading once if you're setting up CD-based systems or the demanding ones:
 
 - **[BIOS Files](Reference-BIOS-Files)** — which systems need console firmware, the exact filenames, and where each emulator expects them.
-- **[Overclocking](Reference-Overclocking)** — safely raising the Switch's clocks for N64, Dreamcast, Saturn, PSP, DS, and 3DS.
+- **[Overclocking](Reference-Overclocking)** — safely raising the Switch's clocks for N64, Dreamcast, Saturn, PSP, DS, 3DS, and PS2.
 - **[Disc Images & Multi-Disc Games](Reference-Disc-Images)** — `.cue`/`.bin`/`.chd`/`.gdi` explained, and how to handle multi-disc games with `.m3u` playlists.
 - **[Troubleshooting](Reference-Troubleshooting)** — "I downloaded a game but the emulator doesn't see it," black screens, slow games, missing saves.
 
@@ -56,14 +60,14 @@ These are the folder names HaulNX creates under the ROM root. Emulator pages ref
 | `n64` | Nintendo 64 | | `neo-geo` / `neo-geo-cd` | Neo Geo AES/MVS / CD |
 | `gb` / `gbc` / `gba` | Game Boy line | | `neo-geo-pocket` / `neo-geo-pocket-color` | Neo Geo Pocket |
 | `nds` / `3ds` | DS / 3DS | | `atari-2600` / `atari-5200` / `atari-7800` | Atari consoles |
-| `gc` / `wii` | GameCube / Wii | | `atari-lynx` / `atari-jaguar` | Atari handheld / Jaguar |
+| `gc` / `wii` / `wiiu` | GameCube / Wii / Wii U | | `atari-lynx` / `atari-jaguar` | Atari handheld / Jaguar |
 | `virtual-boy` / `pokemon-mini` / `game-and-watch` | Nintendo oddballs | | `wonderswan` / `wonderswan-color` | Bandai WonderSwan |
 | `sg-1000` / `master-system` / `game-gear` | Sega 8-bit | | `colecovision` / `intellivision` / `odyssey2` | Early consoles |
 | `genesis` / `sega-cd` / `sega-32x` | Sega 16-bit | | `vectrex` / `channel-f` / `supervision` | Early consoles |
 | `saturn` / `dc` | Saturn / Dreamcast | | `3do` / `cd-i` | CD-era oddballs |
 | `atomiswave` / `naomi` | Sega arcade | | `arcade` / `fbneo` | Arcade romsets |
 
-A note on expectations: the Switch (especially unclocked) comfortably emulates up through the 16/32-bit generations, PS1 ([DuckStation](Emulator-DuckStation)), and most handhelds. N64, Dreamcast ([Flycast](Emulator-Flycast)), Saturn ([Yaba Sanshiro](Emulator-YabaSanshiro)), PSP, and DS range from "great" to "depends on the game" — an [overclock](Reference-Overclocking) matters for these. 3DS is newly playable via [Dekopon](Emulator-Dekopon), game-dependent. GameCube/Wii/PS2 folders exist mainly for library organization — see [Experimental](Emulator-Experimental) for what's technically possible, but no Switch-side emulator runs those well.
+A note on expectations: the Switch (especially unclocked) comfortably emulates up through the 16/32-bit generations, PS1 ([DuckStation](Emulator-DuckStation)), and most handhelds. N64, Dreamcast ([Flycast](Emulator-Flycast)), Saturn ([Yaba Sanshiro](Emulator-YabaSanshiro)), PSP, and DS range from "great" to "depends on the game" — an [overclock](Reference-Overclocking) matters for these. 3DS is newly playable via [Raikopon](Emulator-Raikopon) or [Dekopon](Emulator-Dekopon), game-dependent. PS2 has become genuinely possible for lighter titles via [NetherSX2](Emulator-NetherSX2), with a hard ceiling above them, and Wii U has a brand-new and unproven option in [Cemu](Emulator-Cemu). GameCube/Wii folders exist mainly for library organization — see [Experimental](Emulator-Experimental) for what's technically possible, but nothing on Switch runs those well.
 
 ## Legal note
 

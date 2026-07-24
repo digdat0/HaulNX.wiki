@@ -4,7 +4,9 @@
 
 melonDS is the DS emulator of choice on Switch. The port started with Hydr8gon, got its big performance work (JIT recompiler) from RSDuck, and is carried on today by community builds — grab whichever the GBAtemp thread or the Homebrew App Store currently points at.
 
-This is the one emulator on this wiki with a **hard BIOS requirement** — it won't start games without DS system files.
+It has a **hard BIOS requirement** — it won't start games without DS system files.
+
+**There are two DS emulators on this wiki now.** [DraStic](Emulator-DraStic) is the other one: it reads zipped ROMs directly and has more shader/layout options, but needs a game override to launch. melonDS is the simpler choice — it starts straight from the homebrew menu. The [DraStic page](Emulator-DraStic) has a side-by-side comparison if you're picking.
 
 ## Install
 

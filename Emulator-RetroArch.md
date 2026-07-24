@@ -74,8 +74,10 @@ Availability varies a little between RetroArch releases; this is the well-trodde
 | `supervision` | Potator | |
 | `3do` | Opera | Needs BIOS |
 | `cd-i` | — | No practical Switch option |
-| `3ds` | — | No core — use the standalone [Dekopon](Emulator-Dekopon) |
-| `gc`, `wii`, `ps2` | — | Beyond the Switch — folders are for library organization only |
+| `3ds` | — | No core — use standalone [Raikopon](Emulator-Raikopon) or [Dekopon](Emulator-Dekopon) |
+| `ps2` | — | No RetroArch core on Switch — use [NetherSX2](Emulator-NetherSX2) |
+| `wiiu` | — | No core — use the standalone [Cemu](Emulator-Cemu) |
+| `gc`, `wii` | — | Beyond the Switch — folders are for library organization only |
 
 ## Tips
 
