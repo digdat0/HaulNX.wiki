@@ -36,7 +36,13 @@ Each emulator gets its own page with install steps, where it expects ROMs, and h
 | [Yaba Sanshiro](Emulator-YabaSanshiro) | Sega Saturn | Homebrew NRO | `sd:/roms/saturn`; heavy — expect misses on Switch |
 | [NetherSX2](Emulator-NetherSX2) | Sony PlayStation 2 | Homebrew NRO | `sd:/roms/ps2`; needs BIOS; won't run in applet mode |
 | [Cemu](Emulator-Cemu) | Nintendo Wii U | Homebrew NRO | `sd:/roms/wiiu`; needs keys; brand new, expect rough edges |
-| [Experimental: GC / Wii](Emulator-Experimental) | GameCube, Wii | Homebrew NRO | Not realistically playable — read before trying |
+| [UAE4ALL2](Emulator-UAE4ALL2) | Commodore Amiga | Homebrew NRO | `sd:/roms/amiga`; needs a Kickstart ROM; unofficial, hidden by default |
+| [Vapor Spec](Emulator-VaporSpec) | ZX Spectrum | Homebrew NRO | `sd:/roms/zx-spectrum`; unofficial, hidden by default |
+| [CHIP-8](Emulator-CHIP-8) | CHIP-8 | RetroArch core | `sd:/roms/chip8`; hidden by default |
+| [PICO-8](Emulator-PICO-8) | PICO-8 | Per-cart Switch export | `sd:/roms/pico8`; needs a paid PICO-8 license; hidden by default |
+| [Tamagotchi](Emulator-Tamagotchi) | Tamagotchi | Homebrew NRO | `sd:/roms/tamagotchi`; unofficial, hidden by default |
+| [Flash (Ruffle)](Emulator-Flash) | Adobe Flash Games | Homebrew NRO | `sd:/roms/flash`; experimental, hidden by default |
+| [Experimental: GC / Wii / Vita](Emulator-Experimental) | GameCube, Wii, PS Vita | Homebrew NRO (GC/Wii) / n/a (Vita) | Not realistically playable — read before trying |
 
 **Not sure which to pick?** Start with **RetroArch** — one install covers almost every console HaulNX can download for, and its playlist scanner understands the `sd:/roms/<console>` layout with zero per-file work.
 
@@ -73,8 +79,10 @@ These are the folder names HaulNX creates under the ROM root. Emulator pages ref
 | `genesis` / `sega-cd` / `sega-32x` | Sega 16-bit | | `vectrex` / `channel-f` / `supervision` | Early consoles |
 | `saturn` / `dc` | Saturn / Dreamcast | | `3do` / `cd-i` | CD-era oddballs |
 | `atomiswave` / `naomi` | Sega arcade | | `arcade` / `fbneo` | Arcade romsets |
+| `vita` | PlayStation Vita | | `amiga` / `zx-spectrum` | Commodore Amiga / ZX Spectrum |
+| `chip8` / `pico8` | Fantasy/hobbyist systems | | `tamagotchi` / `flash` | Tamagotchi / Adobe Flash Games |
 
-A note on expectations: the Switch (especially unclocked) comfortably emulates up through the 16/32-bit generations, PS1 ([DuckStation](Emulator-DuckStation)), and most handhelds. N64, Dreamcast ([Flycast](Emulator-Flycast)), Saturn ([Yaba Sanshiro](Emulator-YabaSanshiro)), PSP, and DS range from "great" to "depends on the game" — an [overclock](Reference-Overclocking) matters for these. 3DS is newly playable via [Raikopon](Emulator-Raikopon) or [Dekopon](Emulator-Dekopon), game-dependent. PS2 has become genuinely possible for lighter titles via [NetherSX2](Emulator-NetherSX2), with a hard ceiling above them, and Wii U has a brand-new and unproven option in [Cemu](Emulator-Cemu). GameCube/Wii folders exist mainly for library organization — see [Experimental](Emulator-Experimental) for what's technically possible, but nothing on Switch runs those well.
+A note on expectations: the Switch (especially unclocked) comfortably emulates up through the 16/32-bit generations, PS1 ([DuckStation](Emulator-DuckStation)), and most handhelds. N64, Dreamcast ([Flycast](Emulator-Flycast)), Saturn ([Yaba Sanshiro](Emulator-YabaSanshiro)), PSP, and DS range from "great" to "depends on the game" — an [overclock](Reference-Overclocking) matters for these. 3DS is newly playable via [Raikopon](Emulator-Raikopon) or [Dekopon](Emulator-Dekopon), game-dependent. PS2 has become genuinely possible for lighter titles via [NetherSX2](Emulator-NetherSX2), with a hard ceiling above them, and Wii U has a brand-new and unproven option in [Cemu](Emulator-Cemu). GameCube/Wii folders exist mainly for library organization — see [Experimental](Emulator-Experimental) for what's technically possible, but nothing on Switch runs those well; PS Vita is in the same "organization only" bucket for the opposite reason — it's more powerful hardware than the Switch, not less. Amiga, ZX Spectrum, CHIP-8, PICO-8, Tamagotchi, and Flash are small unofficial/hobbyist ports, shipped hidden in HaulNX by default — see their individual pages above.
 
 ## Legal note
 

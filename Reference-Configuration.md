@@ -40,7 +40,7 @@ item ids you choose to use:
 
 A **console** is a folder under `sdmc:/roms/` (e.g. `snes`), and each console
 groups one or more **repos**. The consoles you can pick from come from a fixed
-supported list of **53 folders**, so files always land somewhere your emulators
+supported list of **60 folders**, so files always land somewhere your emulators
 will look — you can't create an arbitrary folder in the app. To change the set,
 edit `consoles` in `dl_sources.json`.
 
