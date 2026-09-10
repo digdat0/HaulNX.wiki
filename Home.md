@@ -37,6 +37,7 @@ Each emulator gets its own page with install steps, where it expects ROMs, and h
 | [NetherSX2](Emulator-NetherSX2) | Sony PlayStation 2 | Homebrew NRO | `sd:/roms/ps2`; needs BIOS; won't run in applet mode |
 | [Cemu](Emulator-Cemu) | Nintendo Wii U | Homebrew NRO | `sd:/roms/wiiu`; needs keys; brand new, expect rough edges |
 | [UAE4ALL2](Emulator-UAE4ALL2) | Commodore Amiga | Homebrew NRO | `sd:/roms/amiga`; needs a Kickstart ROM; unofficial, hidden by default |
+| [UAE4ALL2-HD](Emulator-UAE4ALL2-HD) | Commodore Amiga | Homebrew NRO | `sd:/roms/amiga`; needs a Kickstart ROM; unofficial, hidden by default; WHDLoad/HDF/CD32 support |
 | [Vapor Spec](Emulator-VaporSpec) | ZX Spectrum | Homebrew NRO | `sd:/roms/zx-spectrum`; unofficial, hidden by default |
 | [CHIP-8](Emulator-CHIP-8) | CHIP-8 | RetroArch core | `sd:/roms/chip8`; hidden by default |
 | [PICO-8](Emulator-PICO-8) | PICO-8 | Per-cart Switch export | `sd:/roms/pico8`; needs a paid PICO-8 license; hidden by default |
