@@ -20,3 +20,15 @@ Download CHIP-8 programs with HaulNX — they land in `sd:/roms/chip8/`. Point R
 ## Format notes
 
 CHIP-8 programs are commonly distributed as `.ch8` files, tiny binary files (often just a few kilobytes).
+
+## Standalone CHIP-8 apps
+
+HaulNX also recognises two standalone Switch players. Both are small, old and unmaintained; the RetroArch core above is the better-supported route.
+
+## AXChip8
+
+A simple CHIP-8 emulator by darkxex. **Get it:** [darkxex/AXChip8](https://github.com/darkxex/AXChip8/releases) — `AXChip8.nro` (v1.0, 2020). HaulNX can install and update it from the Emulators tab.
+
+## CHIP8-NX
+
+A CHIP-8 emulator by Marice, ported from an SDL2 CHIP-8 emulator. **Get it:** [Marice/CHIP8-NX](https://github.com/Marice/CHIP8-NX/releases) — a zip (v0.3 pre-release, 2018). The Switch's buttons are mapped to the CHIP-8 keys 1–15; **Plus** exits to the homebrew menu.

@@ -1,30 +1,24 @@
-**Systems:** GameCube (`gc`), Wii (`wii`), PlayStation Vita (`vita`) · **Runs as:** homebrew NRO (GC/Wii) or n/a (Vita) · **Status:** experimental — read this before you get your hopes up
+**Topic:** the ceiling — GameCube, Wii, PS2 and other systems a generation or two past the Switch · **Status:** experimental — read this before you get your hopes up
 
-> **Best effort:** these are moving targets built by small teams and hobbyists, or in the Vita's case not realistically emulated on this hardware at all. Everything here can change or break between releases. Treat this page as "what's possible," not "what's supported."
+> **Best effort:** these are moving targets built by small teams and hobbyists. Everything here can change or break between releases. Treat this page as "what's possible," not "what's supported."
 
-HaulNX creates `gc`, `wii`, and `vita` folders so your library is organized if you collect for those systems — but the honest position is that **the Switch cannot properly emulate them.** GameCube/Wii are a generation or two beyond what the Switch's hardware handles, and the Vita is a *more* powerful device than the Switch, not a less powerful one — there is no realistic path to emulating it here. What follows for GC/Wii exists, and is fun to poke at, but is not a way to actually play those libraries.
+This is the honest-expectations page for the systems that sit beyond what the Switch comfortably handles. HaulNX creates folders like `gc`, `wii`, and `ps2` so your library is organized if you collect for them, and there are now real emulators behind some of those folders — but "a build exists" and "you'll actually play the library" are different things, and this page is where that gap gets spelled out.
 
-**PS2 has moved off this page.** It used to live here alongside GameCube and Wii, and for years that was the right place for it. [NetherSX2](Emulator-NetherSX2) changed that — lighter PS2 games now genuinely play on Switch, so PS2 has its own page.
+**Both GameCube/Wii and PS2 have graduated onto their own pages.** They used to live here as "what's technically possible"; each now has a real, release-based Switch emulator, so each got a proper guide. Use **[Dolphin](Emulator-Dolphin)** for GameCube and Wii, and **[NetherSX2](Emulator-NetherSX2)** for PS2. What stays here is the framing — the ceiling those emulators run into on this hardware, and the alternatives.
 
 If you want games you'll actually finish, stick to the systems on the [wiki home](Home) — through PS1, Dreamcast, PSP, and the handhelds, the Switch does great.
 
-## GameCube / Wii — DolphiiN
+## GameCube / Wii — see [Dolphin](Emulator-Dolphin)
 
-**DolphiiN** is a Switch port of Dolphin. On an overclocked Switch a handful of lighter GameCube games are playable-ish; most GameCube games are slow, and Wii is largely out of reach (and its motion/pointer controls are a separate problem).
+GameCube and Wii have graduated onto their own page. Use **[dolphin-nx](Emulator-Dolphin)** — a proper release-based Switch port of Dolphin, with install steps, formats, and the honest performance picture on its own guide. On an overclocked Switch a handful of lighter GameCube games are playable-ish; most GameCube games are slow, and Wii is largely out of reach (and its motion/pointer controls are a separate problem) — but there's now a real, downloadable emulator behind those folders.
 
-- **Get it:** search the Homebrew App Store or the GBAtemp homebrew forums for the current DolphiiN build — there's no single stable home for it.
-- **Needs:** an aggressive [overclock](Reference-Overclocking), docked, and patience. No BIOS is required for GameCube; some setups want a Wii NAND for Wii.
-- **ROMs:** `sd:/roms/gc` and `sd:/roms/wii` — GameCube as `.iso`/`.rvz`, Wii as `.wbfs`/`.iso`/`.rvz`. `.rvz` is the compact modern format.
+The older **DolphiiN** builds this page used to point at have no single stable home and are superseded by dolphin-nx; reach for them only if you're chasing a specific old build.
 
 ## PlayStation 2 — see [NetherSX2](Emulator-NetherSX2)
 
-PS2 is the one system that graduated off this page. Use [NetherSX2](Emulator-NetherSX2) — it has its own guide.
+PS2 has its own guide now — use [NetherSX2](Emulator-NetherSX2).
 
 **Play!**, the other PS2 emulator with a Switch build, is still around ([project](https://github.com/jpd002/Play-), [purei.org](https://purei.org/)), but its compatibility and speed are far behind NetherSX2 on this hardware. Reach for it only if you're curious.
-
-## PlayStation Vita
-
-`sd:/roms/vita` exists purely for library organization — there is no Switch homebrew emulator for the Vita, and realistically there won't be one. The Vita is built around a much faster ARM Cortex-A9 quad-core and a dedicated GPU roughly comparable to (or ahead of) the Switch's own, so the usual "weaker hardware emulating older/simpler hardware" relationship that makes GameCube/Wii *barely* possible doesn't hold here at all — the Switch would be emulating a peer or stronger machine. If you own Vita games, [Vita3K](https://vita3k.org/) on a PC is the actual emulation project to look at; it isn't Switch homebrew.
 
 ## The realistic alternative
 

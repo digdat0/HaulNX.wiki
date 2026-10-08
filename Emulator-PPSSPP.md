@@ -28,3 +28,7 @@ Nothing to configure — PPSSPP has a built-in file browser:
 - Most 2D and lighter 3D games run full speed at 2x resolution; demanding 3D titles may want 1x. The auto frameskip setting is the first thing to reach for.
 - Save states and saves live in the `memstick` folder next to the app — back that folder up if you reinstall.
 - Docked mode + overclock (via sys-clk or similar) noticeably helps the heavy titles.
+
+## PPSSPP-NX
+
+A second, newer Switch port of PPSSPP from NaGaa95, the author of the Dolphin, Cemu and Vita3K ports. **Get it:** [NaGaa95/ppsspp-nx](https://github.com/NaGaa95/ppsspp-nx/releases) — `PPSSPP.nro` (v1.0.0, September 2026). It's set up the same way as above: no BIOS needed, and point it at `sd:/roms/psp`. HaulNX can install and update it from the Emulators tab.

@@ -18,3 +18,7 @@
 ## Compatibility notes
 
 Ruffle deliberately supports a large **subset** of Flash — it doesn't implement the full ActionScript/AVM feature set, so some older Flash games work perfectly while others (especially ones leaning on AVM2/ActionScript 3, or on Flash APIs like sockets/camera/mic) may not run at all. This is true of Ruffle everywhere, not specific to the Switch port. If a game doesn't work, checking Ruffle's own compatibility notes for that title is more useful than assuming the Switch build is broken.
+
+## FlashNX
+
+The Ruffle-based player HaulNX recognises is **FlashNX**. **Get it:** [Jonathan8520/FlashNX](https://github.com/Jonathan8520/FlashNX/releases) — `FlashNX.nro`, or search the Homebrew App Store for FlashNX. Install it as **`sd:/switch/FlashNX/FlashNX.nro`** (HaulNX's Install button puts it there). It plays `.swf` games from the SD card — AS1/AS2 and part of AS3 — and can also download games from Flashpoint.

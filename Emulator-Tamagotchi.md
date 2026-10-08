@@ -18,3 +18,7 @@
 ## Notes
 
 Tamagotchi emulation is a real-time pet simulation, not a game with a start/end — the internal clock keeps running, and some builds tie it to the system clock the same way the original toy tied it to a battery. Don't expect save states to behave like a normal emulator's.
+
+## Tamatool-NX
+
+The TamaLIB-based build HaulNX recognises is **Tamatool-NX**, a Switch port of TamaTool. **Get it:** [Avellea/tamatool-nx](https://github.com/Avellea/tamatool-nx/releases) — `tamatool-nx.zip` (v1.0.0, 2024). It needs a Tamagotchi P1 ROM named **`rom.bin`** in its folder, which isn't included — supply your own.

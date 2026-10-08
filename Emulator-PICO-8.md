@@ -18,3 +18,15 @@
 ## Legal note
 
 PICO-8 is commercial software. HaulNX does not include it, generate license keys, or crack it — you need your own paid license from Lexaloffle to author/export carts. This page only covers organizing cart files you already have the rights to.
+
+## Standalone PICO-8 players
+
+Two unofficial players run ordinary PICO-8 carts on the Switch without exporting each one. Neither is made or supported by Lexaloffle, and compatibility is incomplete.
+
+## FAKE-08
+
+**Get it:** [jtothebell/fake-08](https://github.com/jtothebell/fake-08/releases) — `FAKE-08.nro` (latest v0.0.2.20, a 2023 pre-release). Put carts (`.p8` text or `.p8.png` image carts) in a **`p8carts/`** folder at the root of the SD card, cycle through them with left/right and start one with **A**.
+
+## ps4-p8
+
+Also called switch-p8. **Get it:** [voliva/ps4-p8](https://github.com/voliva/ps4-p8/releases) — `switch-p8.nro` (v0.5.0, October 2025). It plays built `.p8.png` carts and ships with a few bundled ones; add more in **`sd:/switch/switch-p8/cartridges`**. Around 90 of PICO-8's 105 built-in functions are implemented, so some carts won't run.

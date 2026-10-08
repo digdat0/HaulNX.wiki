@@ -1,4 +1,4 @@
-**Systems:** Sega Saturn (`saturn`) · **Runs as:** homebrew NRO · **Get it:** [devmiyax/yabause](https://github.com/devmiyax/yabause) · also available as a RetroArch core (see below)
+**Systems:** Sega Saturn (`saturn`) · **Runs as:** homebrew NRO · **Get it:** [Thorhax/yabasanshiro-nx](https://github.com/Thorhax/yabasanshiro-nx/releases) — `yabasanshiro.nro` · also available as a RetroArch core (see below)
 
 > **Best effort:** this guide is community-maintained and may lag behind new releases. The emulator's own project (linked above) is the authoritative source — if anything here doesn't match what you see, trust their instructions.
 >
@@ -8,8 +8,11 @@ Yaba Sanshiro (a maintained fork of Yabause) is the standalone route for Sega Sa
 
 ## Install
 
-1. Download the Switch build and extract it so you have `sd:/switch/yabasanshiro/yabasanshiro.nro` and its support folder.
-2. Launch once to generate config, then quit.
+**YabaSanshiro NX** (Thorhax) is the current Switch build: devMiyax's YabaSanshiro with its ARM64 dynarec and OpenGL renderer, plus a launcher adapted from the [Dolphin](Emulator-Dolphin) NX frontend (cover art, favourites, per-game settings, USB and SMB shares).
+
+1. Download `yabasanshiro.nro` from the [releases page](https://github.com/Thorhax/yabasanshiro-nx/releases) and copy it to **`sd:/switch/yabasanshiro/`**. HaulNX's Emulators tab can install and update it for you, and puts it in that folder.
+2. **Overclock the CPU to 1785 MHz** (sys-clk or similar) — at stock clocks many games won't hold full speed.
+3. Everything the app keeps — `games/`, `bios/`, `states/`, `cheats/`, `covers/`, settings and logs — lives in `sd:/switch/yabasanshiro/`.
 
 ## BIOS files
 
@@ -19,16 +22,16 @@ Many Saturn games run on the emulator's built-in HLE BIOS, but a real BIOS impro
 |---|---|
 | `saturn_bios.bin` (a.k.a. `sega_101.bin` / `mpr-17933.bin`) | Region-appropriate Saturn BIOS |
 
-Place it where the build's settings point (standalone: a `bios/` folder next to the app; RetroArch: `sd:/retroarch/cores/system/`). See [BIOS Files](Reference-BIOS-Files).
+Place it in `sd:/switch/yabasanshiro/bios/` (standalone — it picks a Japanese or US/European BIOS by the disc's region) or `sd:/retroarch/cores/system/` (RetroArch). See [BIOS Files](Reference-BIOS-Files).
 
 ## Point it at your HaulNX library
 
 1. Download Saturn games with HaulNX — they land in `sd:/roms/saturn/`.
-2. Open the emulator's file browser and navigate to `/roms/saturn`.
+2. In the launcher, add `/roms/saturn` as a game folder (its default is `sd:/switch/yabasanshiro/games/`).
 
 ## File formats
 
-- Saturn games are disc images: `.cue`+`.bin`, `.chd`, or `.mds`/`.mdf`. **`.chd` is recommended** for size and for keeping multi-track discs tidy.
+- Saturn games are disc images: `.cue`+`.bin`, `.chd`, `.iso`, `.ccd`/`.img`, or `.mds`/`.mdf`. **`.chd` is recommended** for size and for keeping multi-track discs tidy.
 - **Multi-disc games** use an `.m3u` playlist — see [Disc Images & Multi-Disc Games](Reference-Disc-Images).
 - Extract any `.zip` wrapper HaulNX left around a disc image before loading.
 

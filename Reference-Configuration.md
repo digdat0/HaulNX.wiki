@@ -3,6 +3,11 @@ touch these by hand — the app writes them for you, and the
 [App Utility](Reference-App-Utility) is the comfortable way to build a collection
 on a PC. This page is for when you *do* want to edit them directly.
 
+> **Folder layout (1.1.0+):** config and data files live in a **`config/`**
+> subfolder and logs in a **`logs/`** subfolder. If you're updating from an
+> earlier build that kept them loose in the app root, HaulNX **moves them into
+> the new subfolders automatically** on first launch — nothing to do by hand.
+
 ## `dl_sources.json` — your collections
 
 Seeded empty on first run (just the supported-console list), then filled in as you
@@ -40,7 +45,7 @@ item ids you choose to use:
 
 A **console** is a folder under `sdmc:/roms/` (e.g. `snes`), and each console
 groups one or more **repos**. The consoles you can pick from come from a fixed
-supported list of **60 folders**, so files always land somewhere your emulators
+supported list of **64 folders**, so files always land somewhere your emulators
 will look — you can't create an arbitrary folder in the app. To change the set,
 edit `consoles` in `dl_sources.json`.
 
@@ -66,17 +71,20 @@ credentials**.
 
 | Path | Purpose |
 |------|---------|
-| `sdmc:/switch/HaulNX/dl_sources.json` | console groups + repos + supported list |
-| `sdmc:/switch/HaulNX/credentials.json` | archive.org S3 keys (optional) |
-| `sdmc:/switch/HaulNX/prefs.json` | settings (theme, language, pins, download limit, …) |
-| `sdmc:/switch/HaulNX/queue.json` | saved download queue |
+| `sdmc:/switch/HaulNX/config/dl_sources.json` | console groups + repos + supported list |
+| `sdmc:/switch/HaulNX/config/dl_sources.bak.json` · `…bak2.json` | rolling backups of the collection file |
+| `sdmc:/switch/HaulNX/config/credentials.json` | archive.org S3 keys (optional) |
+| `sdmc:/switch/HaulNX/config/prefs.json` | settings (theme, language, pins, download limit, custom folders, …) |
+| `sdmc:/switch/HaulNX/config/queue.json` | saved download queue |
+| `sdmc:/switch/HaulNX/config/inst_sizes.json` | cached installed-folder sizes (rebuilt on demand) |
 | `sdmc:/switch/HaulNX/cache/<id>.json` | cached metadata |
 | `sdmc:/switch/HaulNX/downloads/` | temporary `.part` files |
-| `sdmc:/switch/HaulNX/downloads.log` | download history (text) |
-| `sdmc:/switch/HaulNX/downloads.jsonl` | download history (structured, powers re-download from the log) |
 | `sdmc:/switch/HaulNX/lang/<code>.json` | optional language overrides (built-in translations ship in the app) |
-| `sdmc:/switch/HaulNX/debug.log` | network/extraction diagnostics (viewable + clearable in Settings → View logs) |
-| `sdmc:/roms/<console>/` | default ROM destination (or your custom override) |
+| `sdmc:/switch/HaulNX/logs/debug.log` | network/extraction diagnostics (viewable + clearable in Settings → Logs) |
+| `sdmc:/switch/HaulNX/logs/downloads.log` | download history (text) |
+| `sdmc:/switch/HaulNX/logs/downloads.jsonl` | download history (structured, powers re-download from the log) |
+| `sdmc:/switch/HaulNX/logs/transfers.log` · `speedtest.log` · `exbench.log` | Wi-Fi transfer, speed-test and extraction-benchmark logs |
+| `sdmc:/roms/<console>/` | default ROM destination (or your [custom override](Reference-Custom-Folders)) |
 
 Every log has a size ceiling. Once one is reached the file is moved aside as
 `<name>.1` (replacing any previous `.1`) and a fresh one starts, so a long-lived
@@ -85,7 +93,11 @@ install keeps at most two generations of each instead of growing forever.
 ## The ROM folder
 
 Downloads land in `sdmc:/roms/<console>/` by default. To put the library
-elsewhere, use **Settings → Advanced settings → ROM Download Folder** — an
-on-screen SD-card browser lets you navigate to a folder and pick it (**X** to use
-the current folder, **Y** to reset to the default). See
+elsewhere, use **Settings → Storage → ROM Download Folder** — an on-screen
+SD-card browser lets you navigate to a folder and pick it (**X** to use the
+current folder, **Y** to reset to the default).
+
+You can also route **individual consoles** to their own folders while the rest
+stay on the default — see **[Custom Folders](Reference-Custom-Folders)** for the
+full walkthrough of both the global and per-console overrides. Either way, see
 [using it with your emulators](Home) for pointing emulators at whatever you choose.

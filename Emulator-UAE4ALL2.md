@@ -23,3 +23,7 @@ Amiga software is typically distributed as `.adf` (floppy disk images, often mul
 ## The realistic alternative
 
 Amiga emulation is mature and excellent on PC (WinUAE, FS-UAE) and even on Android. The Switch port exists mainly for the novelty of having it in your pocket alongside everything else — expect to fall back to a PC for anything demanding.
+
+## Where to get it
+
+HaulNX's update check follows **[rsn8887/uae4all2](https://github.com/rsn8887/uae4all2/releases)** — the Switch build is the `uae4all2_<version>_switch.zip` asset (v2.12, March 2024). Start it in **application mode** (hold R while opening a game from the HOME menu), not applet mode, or saving configs and exporting save states won't work. For the HD-GUI fork, see [UAE4ALL2-HD](Emulator-UAE4ALL2-HD).

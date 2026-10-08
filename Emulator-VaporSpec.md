@@ -22,3 +22,7 @@ ZX Spectrum software commonly ships as `.tap`, `.tzx` (tape images), `.z80`, or 
 ## Tips
 
 - On-screen/virtual keyboard mapping matters more here than on most systems, since Spectrum games were built around a full keyboard rather than a joystick — check the emulator's control remapping before giving up on a game that seems unresponsive.
+
+## Heads up: what Vapor Spec actually is
+
+The Switch build HaulNX recognises, **[minkcv/vm-switch](https://github.com/minkcv/vm-switch/releases)** (`VaporSpecSwitch.zip`, v1.3), is **Vapor Spec** — its own virtual game platform with games written for it, not a Sinclair ZX Spectrum emulator. To install it, put `vm-switch.nro` and its `vaporspec` folder in `sd:/switch/VaporSpecSwitch/`. For real ZX Spectrum games, use a RetroArch Spectrum core (Fuse).
