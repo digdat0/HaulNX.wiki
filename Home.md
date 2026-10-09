@@ -22,6 +22,8 @@ Each emulator gets its own page with install steps, where it expects ROMs, and h
 | [TICO](Emulator-TICO) | Multi-system frontend | Homebrew NRO | Set its ROM path to `sd:/roms` in TICO's settings |
 | [SCCM-Retro](Emulator-SCCM-Retro) | Multi-system (Linux build) | Linux partition | ROMs live on the Linux partition — copy or sync from `sd:/roms` |
 | [Lakka](Emulator-Lakka) | Nearly everything (RetroArch/Linux) | Linux partition | Same partition caveat as SCCM-Retro |
+| [NXStation](Emulator-NXStation) | Multi-system frontend (RetroArch) | Homebrew NRO | Reads `sd:/roms/<system>` directly; box art via ScreenScraper |
+| [ScummVM](Emulator-ScummVM) | Point-and-click adventure games | Homebrew NRO | Game folders under `sd:/switch/scummvm/`; builds from scummvm.org |
 | [PPSSPP](Emulator-PPSSPP) | Sony PSP | Homebrew NRO | Built-in file browser — just navigate to `sd:/roms/psp` |
 | [mGBA](Emulator-mGBA) | GBA, GB, GBC | Homebrew NRO | File browser — `sd:/roms/gba`, `sd:/roms/gb`, `sd:/roms/gbc` |
 | [melonDS](Emulator-melonDS) | Nintendo DS | Homebrew NRO | File browser — `sd:/roms/nds`; needs BIOS/firmware files |
@@ -56,7 +58,7 @@ Each emulator gets its own page with install steps, where it expects ROMs, and h
 | [Tamagotchi](Emulator-Tamagotchi) | Tamagotchi | Homebrew NRO | Tamatool-NX; needs `rom.bin`; hidden by default |
 | [Flash (Ruffle)](Emulator-Flash) | Adobe Flash Games | Homebrew NRO | FlashNX; `.swf` files; hidden by default |
 | [Libretro cores](Emulator-Libretro-Cores) | NES, Master System, SNES | RetroArch cores | FCEUmm, SMS Plus GX, snes9x2010 — install from RetroArch |
-| [Legacy ports](Emulator-Legacy-Ports) | GB, GBA, DS, NES | Homebrew NROs | GameLad, khedgb, vba-next, DeSmuME-NX, LaiNES, NoiES — unmaintained |
+| [Legacy ports](Emulator-Legacy-Ports) | GB, GBA, DS, NES, Neo Geo Pocket, PC/DOS | Homebrew NROs | GameLad, khedgb, vba-next, DeSmuME-NX, LaiNES, NoiES, Neopop-SDL, UniPCemu — unmaintained |
 | [Experimental / ceiling](Emulator-Experimental) | Where the hardware runs out | — | Honest expectations for GC/Wii and PS2 alternatives |
 
 **Not sure which to pick?** Start with **RetroArch** — one install covers almost every console HaulNX can download for, and its playlist scanner understands the `sd:/roms/<console>` layout with zero per-file work.
